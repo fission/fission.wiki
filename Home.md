@@ -1,1 +1,1 @@
-Welcome to the fission wiki!
+Welcome to the Fission wiki!
